@@ -80,6 +80,6 @@ valid = false;
 
 if(valid){
 success.textContent =
-`Demo report accepted for ${service.value}`;
+`Demo report accepted forervice.value}`;
 }
 });
